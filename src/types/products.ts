@@ -9,5 +9,10 @@ export interface Product {
     rating: {
         rate: number;
         count: number;
-    } 
+    }
+}
+
+export interface ServiceResponse<T> {
+    data: T | null;
+    error: string | null;
 }

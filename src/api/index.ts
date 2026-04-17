@@ -1,11 +1,6 @@
-import { Product } from "../types/products";
+import { Product, ServiceResponse } from "../types/products";
 
 const API_URL = "https://fakestoreapi.com";
-
-export interface ServiceResponse<T> {
-    data: T | null;
-    error: string | null;
-}
 
 export const getProducts = async (): Promise<ServiceResponse<Product[]>> => {
     try {
