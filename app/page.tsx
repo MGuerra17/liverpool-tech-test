@@ -9,9 +9,9 @@ export default async function Home() {
   }
 
   return (
-    <div>
+    <div style={{ padding: "1rem" }}>
       <h1>Products</h1>
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "1rem" }}>
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         {data?.map((product) => (
           <ProductCard key={product.id} product={product} />
         ))}
