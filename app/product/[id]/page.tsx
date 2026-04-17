@@ -4,10 +4,10 @@ import ProductDetailCard from "@/src/components/ProductDetailCard";
 export default async function ProductPage({
   params,
 }: {
-  params: Promise<{ slug: string }>
+  params: Promise<{ id: string }>
 }) {
-    const { slug } = await params;
-    const { data, error } = await getProductById(Number(slug));
+    const { id } = await params;
+    const { data, error } = await getProductById(Number(id));
 
     if (error || !data) {
         return <div>Error: {error ?? "Product not found"}</div>;
