@@ -5,10 +5,8 @@ import Link from "next/link";
 
 export default function ProductDetailCard({ product }: { product: Product }) {
     return (
-        <div style={{ display: "flex", maxWidth: "1200px", margin: "0 auto"}}>
-            <div style={{ position: "relative", width: "400px", height: "400px", flexShrink: 0 }}>
-                <Image src={product.image} alt={product.title} fill sizes="400px" style={{ objectFit: "contain", padding: "1rem" }} />
-            </div>
+        <div className="product-detail">
+            <Image src={product.image} alt={product.title} width={400} height={400} className="product-detail__image" style={{ objectFit: "contain", padding: "1rem" }} />
             <div style={{ padding: "1rem", display: "flex", flexDirection: "column", gap: "1rem"}}>
               <p>{product.category}</p>
               <p style={{ fontSize: "24px" }}>{product.title}</p>
